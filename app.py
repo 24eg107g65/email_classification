@@ -11,7 +11,7 @@ from sklearn.model_selection import train_test_split
 from sklearn.naive_bayes import MultinomialNB
 
 DATA_PATH = Path(__file__).parent / "data" / "emails.csv"
-BYLINE = "BY M VENKAT NAIK, LinkedIn, Bytexl"
+BYLINE = "BY T RAMU, LinkedIn, Bytexl"
 
 st.set_page_config(page_title="Naive Bayes Spam Classifier", page_icon="📧", layout="wide")
 
