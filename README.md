@@ -1,6 +1,4 @@
 # Naive Bayes Spam Classifier (Streamlit)
-
-
 A small Streamlit app that trains a Multinomial Naive Bayes model on a 40-email
 dataset (20 spam, 20 ham) and predicts whether a new email is spam.
 
